@@ -1096,114 +1096,18 @@
     }
 
     /* ==========================================================================
-       RSVP FORM
+       RSVP GOOGLE FORM
        ========================================================================== */
-    .form-group {
-      margin-bottom: 14px;
-    }
-
-    .form-label {
+    .google-form-embed {
       display: block;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--muted);
-      margin-bottom: 6px;
-    }
-
-    .form-input,
-    .form-select,
-    .form-textarea {
       width: 100%;
-      padding: 12px 14px;
-      border-radius: 14px;
-      border: 1.5px solid var(--blush);
-      background: var(--bg-linen);
-      color: var(--charcoal);
-      font-family: inherit;
-      font-size: 14px;
-      outline: none;
-      transition: border-color 0.2s ease, background-color 0.2s ease;
-    }
-
-    .form-input:focus,
-    .form-select:focus,
-    .form-textarea:focus {
-      border-color: var(--mauve);
-      background: #FFFFFF;
-    }
-
-    .radio-pills {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-    }
-
-    .radio-pill input {
-      position: absolute;
-      opacity: 0;
-      pointer-events: none;
-    }
-
-    .radio-pill span {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 11px 10px;
-      border-radius: 14px;
-      border: 1.5px solid var(--blush);
-      background: var(--bg-linen);
-      font-size: 12.5px;
-      font-weight: 600;
-      color: var(--muted);
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .radio-pill input:checked + span {
-      border-color: var(--mauve);
-      background: var(--blush-soft);
-      color: var(--mauve-dark);
-    }
-
-    .form-row-2 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
+      height: 1100px;
+      border: 0;
     }
 
     /* ==========================================================================
        MODAL & TOAST
        ========================================================================== */
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      z-index: 500;
-      background: rgba(42, 36, 38, 0.55);
-      backdrop-filter: blur(4px);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-    }
-
-    .modal-backdrop.is-open {
-      display: flex;
-    }
-
-    .modal-card {
-      width: 100%;
-      max-width: 360px;
-      background: #FFFFFF;
-      border: 1px solid var(--blush);
-      border-radius: 26px;
-      padding: 28px 22px;
-      text-align: center;
-      box-shadow: 0 24px 50px rgba(42, 36, 38, 0.25);
-    }
-
     .toast {
       position: fixed;
       left: 50%;
@@ -1753,7 +1657,7 @@
     </section>
 
     <!-- ======================================================================
-         ATTENDANCE & RSVP (NETLIFY FORMS)
+         ATTENDANCE & RSVP (GOOGLE FORMS)
          ====================================================================== -->
     <section id="rsvp" class="section">
       <div class="section-header">
@@ -1764,57 +1668,16 @@
       </div>
 
       <div class="card">
-        <form id="rsvpForm" method="POST" name="wedding-rsvp" data-netlify="true">
-          <input type="hidden" name="form-name" value="wedding-rsvp" />
-
-          <div class="form-group">
-            <label for="guest_name" class="form-label">Full Name</label>
-            <input id="guest_name" name="full_name" type="text" required class="form-input" placeholder="Your full name" />
-          </div>
-
-          <div class="form-group">
-            <span class="form-label">Attendance</span>
-            <div class="radio-pills">
-              <label class="radio-pill">
-                <input type="radio" name="attendance" value="Joyfully Accepts" checked />
-                <span>Joyfully Accepts</span>
-              </label>
-              <label class="radio-pill">
-                <input type="radio" name="attendance" value="Regretfully Declines" />
-                <span>Regretfully Declines</span>
-              </label>
-            </div>
-          </div>
-
-          <div class="form-row-2">
-            <div class="form-group">
-              <label for="party_size" class="form-label">Party Size</label>
-              <select id="party_size" name="party_size" class="form-select">
-                <option value="1">1 Guest</option>
-                <option value="2">2 Guests</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label for="dietary" class="form-label">Dietary Preference</label>
-              <select id="dietary" name="dietary_preference" class="form-select">
-                <option value="None">None</option>
-                <option value="No Pork">No Pork</option>
-                <option value="Vegetarian">Vegetarian</option>
-                <option value="Halal">Halal</option>
-                <option value="Allergies (see note)">Allergies (see note)</option>
-              </select>
-            </div>
-          </div>
-
-          <div class="form-group">
-            <label for="wishes" class="form-label">Prayers &amp; Wishes</label>
-            <textarea id="wishes" name="prayers_and_wishes" rows="3" class="form-textarea" placeholder="Share your prayers, wishes, or dietary note..."></textarea>
-          </div>
-
-          <button type="submit" id="rsvp-submit-btn" class="btn btn-primary btn-full">
-            Confirm RSVP
-          </button>
-        </form>
+        <iframe
+          class="google-form-embed"
+          src="https://docs.google.com/forms/d/e/1FAIpQLSf2apVWYnWj-KqA7ATcMpgcJ6CTEGHxQGf9wKQtqPf8sO91Yg/viewform?embedded=true"
+          title="Jan and Khel wedding RSVP Google Form"
+          loading="lazy"
+        >Loading RSVP form…</iframe>
+        <p style="margin-top: 12px; text-align: center; font-size: 12px; color: var(--muted);">
+          Having trouble with the embedded form?
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSf2apVWYnWj-KqA7ATcMpgcJ6CTEGHxQGf9wKQtqPf8sO91Yg/viewform" target="_blank" rel="noopener noreferrer" style="color: var(--mauve-dark); text-decoration: underline;">Open it in a new tab</a>.
+        </p>
       </div>
     </section>
 
@@ -1833,18 +1696,6 @@
     <a href="#venue" class="dock-link">Venue</a>
     <a href="#rsvp" class="dock-link">RSVP</a>
   </nav>
-
-  <!-- RSVP Success Modal -->
-  <div id="rsvp-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <div class="modal-card">
-      <div style="font-size: 30px; color: var(--mauve); margin-bottom: 8px;">&#10022;</div>
-      <h3 id="modal-title" class="font-serif" style="font-size: 28px; color: var(--charcoal); margin-bottom: 6px;">Thank You!</h3>
-      <p style="font-size: 13px; color: var(--muted); margin-bottom: 18px;">
-        Your RSVP response has been recorded. We deeply appreciate your prayers and look forward to celebrating with you.
-      </p>
-      <button type="button" id="close-modal-btn" class="btn btn-primary btn-full">Close</button>
-    </div>
-  </div>
 
   <!-- Toast Notification -->
   <div id="toast" class="toast" role="status" aria-live="polite">Address copied!</div>
@@ -1963,56 +1814,6 @@
         });
       });
 
-      /* ----------------------------------------------------------------------
-         6. RSVP FORM (NETLIFY FORMS + GRACEFUL LOCAL PREVIEW)
-         ---------------------------------------------------------------------- */
-      const rsvpForm = document.getElementById('rsvpForm');
-      const rsvpSubmitBtn = document.getElementById('rsvp-submit-btn');
-      const rsvpModal = document.getElementById('rsvp-modal');
-      const closeModalBtn = document.getElementById('close-modal-btn');
-
-      function openModal() {
-        rsvpModal.classList.add('is-open');
-      }
-
-      if (closeModalBtn) {
-        closeModalBtn.addEventListener('click', () => {
-          rsvpModal.classList.remove('is-open');
-        });
-      }
-
-      rsvpModal.addEventListener('click', (e) => {
-        if (e.target === rsvpModal) rsvpModal.classList.remove('is-open');
-      });
-
-      if (rsvpForm) {
-        rsvpForm.addEventListener('submit', (e) => {
-          e.preventDefault();
-          const originalText = rsvpSubmitBtn.textContent;
-          rsvpSubmitBtn.disabled = true;
-          rsvpSubmitBtn.textContent = 'Sending...';
-
-          const formData = new FormData(rsvpForm);
-          fetch('/', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-            body: new URLSearchParams(formData).toString()
-          })
-            .then(() => {
-              rsvpForm.reset();
-              openModal();
-            })
-            .catch(() => {
-              // Graceful local preview fallback when opened outside Netlify
-              rsvpForm.reset();
-              openModal();
-            })
-            .finally(() => {
-              rsvpSubmitBtn.disabled = false;
-              rsvpSubmitBtn.textContent = originalText;
-            });
-        });
-      }
     })();
 // Target: Friday, January 8, 2027 at 2:00 PM Philippine Time (UTC+8)
 const weddingDate = new Date('2027-01-08T14:00:00+08:00').getTime();
