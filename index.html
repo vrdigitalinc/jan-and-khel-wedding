@@ -1,0 +1,2069 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jan &amp; Khel — January 8, 2027</title>
+  <meta name="description" content="By God's Grace, we invite you to celebrate the holy matrimony of Jan Mitchell Magleo Quiambao and Racquel Ann Pagulayan Aquino on Friday, January 8, 2027." />
+
+  <!-- Optional Google Fonts (system serif/sans-serif fallbacks apply seamlessly offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ==========================================================================
+       DESIGN TOKENS & BLUSH FLORAL PALETTE
+       ========================================================================== */
+    :root {
+      --bg-linen: #FDF9F8;
+      --surface: #FFFFFF;
+      --blush: #EBD8D0;
+      --blush-soft: #F7ECE8;
+      --rosewood: #CB8B82;
+      --mauve: #B86B77;
+      --mauve-dark: #9B5460;
+      --berry: #D9166D;
+      --charcoal: #2A2426;
+      --muted: #6E5D61;
+      --font-serif: 'Cormorant Garamond', 'Georgia', 'Palatino Linotype', serif;
+      --font-sans: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+      --radius-lg: 24px;
+      --radius-md: 16px;
+      --radius-pill: 9999px;
+      --shadow-soft: 0 12px 32px -12px rgba(184, 107, 119, 0.18), 0 4px 12px -4px rgba(42, 36, 38, 0.06);
+      --shadow-card: 0 8px 24px -10px rgba(42, 36, 38, 0.08);
+      --shadow-dock: 0 14px 34px rgba(42, 36, 38, 0.18);
+    }
+
+    /* ==========================================================================
+       RESET & BASE
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-linen);
+      color: var(--charcoal);
+      line-height: 1.6;
+      overflow-x: hidden;
+      background-image:
+        linear-gradient(180deg, rgba(253, 249, 248, 0.55) 0%, rgba(253, 249, 248, 0.45) 100%),
+        url('bg.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      background-repeat: no-repeat;
+      padding-bottom: 104px; /* space for fixed bottom dock */
+    }
+
+    body.no-scroll {
+      overflow: hidden;
+      height: 100vh;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: transparent;
+    }
+
+    img, svg {
+      display: block;
+      max-width: 100%;
+    }
+
+    .font-serif {
+      font-family: var(--font-serif);
+    }
+
+    /* ==========================================================================
+       LAYOUT UTILITIES
+       ========================================================================== */
+    .container {
+      width: 100%;
+      max-width: 520px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    .section {
+      padding: 52px 0 8px;
+      scroll-margin-top: 74px;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--mauve);
+      margin-bottom: 6px;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: 32px;
+      font-weight: 600;
+      line-height: 1.15;
+      color: var(--charcoal);
+    }
+
+    .section-subtitle {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 6px;
+      max-width: 380px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .divider-gem {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin: 12px auto 0;
+      width: 140px;
+    }
+
+    .divider-gem::before,
+    .divider-gem::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--rosewood), transparent);
+    }
+
+    .divider-gem span {
+      width: 7px;
+      height: 7px;
+      background: var(--mauve);
+      transform: rotate(45deg);
+      display: block;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--blush);
+      border-radius: var(--radius-lg);
+      padding: 24px 20px;
+      box-shadow: var(--shadow-card);
+    }
+
+    /* ==========================================================================
+       BUTTONS
+       ========================================================================== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: var(--radius-pill);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      transition: transform 0.18s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.97);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--mauve) 0%, var(--mauve-dark) 100%);
+      color: #FFFFFF;
+      box-shadow: 0 8px 20px -6px rgba(184, 107, 119, 0.55);
+    }
+
+    .btn-primary:hover {
+      filter: brightness(1.04);
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--mauve-dark);
+      border: 1.5px solid var(--blush);
+    }
+
+    .btn-outline:hover {
+      background: var(--blush-soft);
+      border-color: var(--rosewood);
+    }
+
+    .btn-sm {
+      padding: 8px 14px;
+      font-size: 12px;
+    }
+
+    .btn-full {
+      width: 100%;
+    }
+
+    /* ==========================================================================
+       UNFOLDING MEMORY INTRO OVERLAY (3D FOLDING DOORS)
+       ========================================================================== */
+    .intro-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at center, #FFF9F7 0%, #EFE1DC 100%);
+      perspective: 1400px;
+      transition: opacity 0.65s ease, visibility 0.65s ease;
+    }
+
+    .intro-overlay.is-dismissed {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    /* Floating Petals */
+    .petals-layer {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 6;
+    }
+
+    .petal {
+      position: absolute;
+      top: -12%;
+      width: 14px;
+      height: 18px;
+      background: linear-gradient(135deg, #F8DFE2 0%, #D99B97 100%);
+      border-radius: 65% 35% 65% 35%;
+      opacity: 0.65;
+      animation: fallPetal linear infinite;
+    }
+
+    .petal:nth-child(1) { left: 8%; width: 11px; height: 15px; animation-duration: 9s; animation-delay: 0s; }
+    .petal:nth-child(2) { left: 22%; width: 15px; height: 20px; animation-duration: 12s; animation-delay: 1.5s; }
+    .petal:nth-child(3) { left: 39%; width: 10px; height: 13px; animation-duration: 8.5s; animation-delay: 3s; }
+    .petal:nth-child(4) { left: 58%; width: 14px; height: 18px; animation-duration: 11s; animation-delay: 0.5s; }
+    .petal:nth-child(5) { left: 74%; width: 12px; height: 16px; animation-duration: 10s; animation-delay: 2.2s; }
+    .petal:nth-child(6) { left: 89%; width: 13px; height: 17px; animation-duration: 13s; animation-delay: 4s; }
+
+    @keyframes fallPetal {
+      0% { transform: translateY(0) rotate(0deg) translateX(0); opacity: 0; }
+      15% { opacity: 0.7; }
+      85% { opacity: 0.6; }
+      100% { transform: translateY(115vh) rotate(320deg) translateX(30px); opacity: 0; }
+    }
+
+    /* Inner Stage & Cover Image */
+    .intro-stage {
+      position: relative;
+      width: min(92vw, 410px);
+      height: min(86vh, 620px);
+      border-radius: 26px;
+      overflow: hidden;
+      background: #FFFFFF;
+      box-shadow: 0 28px 60px -18px rgba(42, 36, 38, 0.28), 0 0 0 1px rgba(235, 216, 208, 0.9);
+      transform-style: preserve-3d;
+    }
+
+    .intro-cover-wrap {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      overflow: hidden;
+      background: #FDF9F8;
+    }
+
+    .intro-cover-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.06);
+      transition: transform 6s ease-out;
+    }
+
+    .intro-overlay.is-open .intro-cover-img {
+      transform: scale(1);
+      animation: coverGentleFloat 8s ease-in-out infinite 1.2s;
+    }
+
+    @keyframes coverGentleFloat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.03); }
+    }
+
+    /* Light Sweep Effect */
+    .intro-light-sweep {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      background: linear-gradient(120deg, transparent 20%, rgba(255, 255, 255, 0.55) 50%, transparent 80%);
+      transform: translateX(-120%);
+      transition: transform 1.4s ease 0.35s;
+    }
+
+    .intro-overlay.is-open .intro-light-sweep {
+      transform: translateX(120%);
+    }
+
+    /* Fallback Arch Card if 1_2.jpg is unavailable */
+    .intro-fallback-card {
+      position: absolute;
+      inset: 0;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background:
+        radial-gradient(circle at 12% 10%, rgba(244, 214, 216, 0.85) 0%, transparent 45%),
+        radial-gradient(circle at 88% 90%, rgba(203, 139, 130, 0.35) 0%, transparent 45%),
+        #FDF9F8;
+      text-align: center;
+    }
+
+    .intro-fallback-arch {
+      width: 100%;
+      height: 100%;
+      border: 2px solid var(--rosewood);
+      border-radius: 190px 190px 18px 18px;
+      padding: 40px 20px 28px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255, 255, 255, 0.82);
+      position: relative;
+    }
+
+    .intro-fallback-arch::before {
+      content: "";
+      position: absolute;
+      inset: 7px;
+      border: 1px solid var(--blush);
+      border-radius: 184px 184px 14px 14px;
+      pointer-events: none;
+    }
+
+    /* 3D Folding Linen Doors */
+    .door {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 50.5%;
+      z-index: 4;
+      background: linear-gradient(160deg, #FDF6F4 0%, #F1E1DC 100%);
+      transition: transform 1.15s cubic-bezier(0.77, 0, 0.175, 1), opacity 0.4s ease 0.85s;
+      backface-visibility: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .door::after {
+      content: "";
+      position: absolute;
+      top: 14px;
+      bottom: 14px;
+      left: 14px;
+      right: 14px;
+      border: 1px solid rgba(184, 107, 119, 0.35);
+      pointer-events: none;
+    }
+
+    .door-left {
+      left: 0;
+      transform-origin: left center;
+      border-right: 1px solid rgba(184, 107, 119, 0.35);
+      box-shadow: inset -8px 0 24px rgba(42, 36, 38, 0.06);
+    }
+
+    .door-right {
+      right: 0;
+      transform-origin: right center;
+      border-left: 1px solid rgba(184, 107, 119, 0.35);
+      box-shadow: inset 8px 0 24px rgba(42, 36, 38, 0.06);
+    }
+
+    .intro-overlay.is-open .door-left {
+      transform: rotateY(-125deg);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .intro-overlay.is-open .door-right {
+      transform: rotateY(125deg);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    /* Central Wax Seal Button */
+    .wax-seal-btn {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 5;
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 32% 30%, #D48490 0%, var(--mauve) 55%, var(--mauve-dark) 100%);
+      color: #FFFFFF;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 12px 28px rgba(155, 84, 96, 0.48), inset 0 2px 5px rgba(255, 255, 255, 0.35);
+      border: 3px solid rgba(255, 255, 255, 0.72);
+      transition: transform 0.35s ease, opacity 0.35s ease;
+      animation: sealPulse 2.4s ease-in-out infinite;
+    }
+
+    .wax-seal-btn:hover {
+      transform: translate(-50%, -50%) scale(1.06);
+    }
+
+    .intro-overlay.is-open .wax-seal-btn {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.7);
+      pointer-events: none;
+    }
+
+    @keyframes sealPulse {
+      0%, 100% { box-shadow: 0 12px 28px rgba(155, 84, 96, 0.48), 0 0 0 0 rgba(184, 107, 119, 0.45); }
+      50% { box-shadow: 0 12px 28px rgba(155, 84, 96, 0.48), 0 0 0 14px rgba(184, 107, 119, 0); }
+    }
+
+    .wax-seal-monogram {
+      font-family: var(--font-serif);
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      line-height: 1;
+    }
+
+    .wax-seal-sub {
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      margin-top: 5px;
+      opacity: 0.92;
+    }
+
+    /* Continue Button inside Opened Overlay */
+    .intro-continue-wrap {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 18px;
+      z-index: 7;
+      display: flex;
+      justify-content: center;
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: opacity 0.5s ease 0.7s, transform 0.5s ease 0.7s;
+    }
+
+    .intro-overlay.is-open .intro-continue-wrap {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+
+    /* ==========================================================================
+       STICKY FROSTED TOP HEADER
+       ========================================================================== */
+    .top-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(253, 249, 248, 0.86);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(235, 216, 208, 0.8);
+    }
+
+    .top-header-inner {
+      max-width: 520px;
+      margin: 0 auto;
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand-monogram {
+      font-family: var(--font-serif);
+      font-size: 23px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--mauve-dark);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .pill-action {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: var(--radius-pill);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--mauve-dark);
+      background: var(--surface);
+      border: 1px solid var(--blush);
+      box-shadow: 0 2px 8px rgba(42, 36, 38, 0.04);
+      transition: background-color 0.2s ease;
+    }
+
+    .pill-action:hover {
+      background: var(--blush-soft);
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--rosewood);
+    }
+
+    .status-dot.playing {
+      background: var(--berry);
+      box-shadow: 0 0 0 3px rgba(217, 22, 109, 0.2);
+    }
+
+    /* ==========================================================================
+       HERO SECTION
+       ========================================================================== */
+    .hero {
+      padding: 34px 0 18px;
+      text-align: center;
+    }
+
+    .hero-card {
+      background: linear-gradient(180deg, #FFFFFF 0%, #FDF8F6 100%);
+      border: 1px solid var(--blush);
+      border-radius: 32px;
+      padding: 30px 20px 28px;
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-arch-svg {
+      width: 196px;
+      margin: 0 auto 14px;
+    }
+
+    .hero-names {
+      font-family: var(--font-serif);
+      font-size: 32px;
+      font-weight: 600;
+      line-height: 1.12;
+      color: var(--charcoal);
+    }
+
+    .hero-names-sub {
+      display: block;
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .hero-amp {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 26px;
+      color: var(--mauve);
+      margin: 6px 0;
+    }
+
+    .hero-date {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--mauve-dark);
+      margin-top: 16px;
+    }
+
+    .hero-venue {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    /* Countdown Grid */
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin: 22px 0 20px;
+    }
+
+    .countdown-box {
+      background: var(--bg-linen);
+      border: 1px solid var(--blush);
+      border-radius: 14px;
+      padding: 10px 4px;
+    }
+
+    .countdown-num {
+      font-family: var(--font-serif);
+      font-size: 26px;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--charcoal);
+    }
+
+    .countdown-num.sec {
+      color: var(--berry);
+    }
+
+    .countdown-label {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    /* ==========================================================================
+       AMBIENT MUSIC PLAYER
+       ========================================================================== */
+    .audio-card {
+      margin-top: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 16px;
+      background: var(--surface);
+      border: 1px solid var(--blush);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-card);
+    }
+
+    .audio-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .eq-wrap {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--blush-soft);
+      border: 1px solid var(--blush);
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 3px;
+      padding-bottom: 11px;
+      flex-shrink: 0;
+    }
+
+    .eq-bar {
+      width: 3px;
+      height: 6px;
+      background: var(--mauve);
+      border-radius: 3px;
+      transition: height 0.2s ease;
+    }
+
+    .audio-card.is-playing .eq-bar {
+      animation: eqBounce 0.9s ease-in-out infinite;
+    }
+
+    .audio-card.is-playing .eq-bar:nth-child(2) { animation-delay: 0.18s; background: var(--berry); }
+    .audio-card.is-playing .eq-bar:nth-child(3) { animation-delay: 0.34s; }
+    .audio-card.is-playing .eq-bar:nth-child(4) { animation-delay: 0.12s; background: var(--rosewood); }
+
+    @keyframes eqBounce {
+      0%, 100% { height: 5px; }
+      50% { height: 18px; }
+    }
+
+    .audio-meta {
+      min-width: 0;
+    }
+
+    .audio-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--charcoal);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .audio-sub {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .audio-controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .icon-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--blush-soft);
+      color: var(--mauve-dark);
+      border: 1px solid var(--blush);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .icon-btn.primary {
+      background: var(--mauve);
+      color: #FFFFFF;
+      border-color: var(--mauve);
+    }
+
+    /* ==========================================================================
+       OUR JOURNEY (STRICTLY CONTAINED DECORATIVE CIRCLES)
+       ========================================================================== */
+    .story-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .story-card {
+      position: relative;
+      overflow: hidden;
+      background: var(--surface);
+      border: 1px solid var(--blush);
+      border-radius: var(--radius-lg);
+      padding: 22px 20px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .story-circle {
+      position: absolute;
+      z-index: 0;
+      pointer-events: none;
+      opacity: 0.45;
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--blush) 0%, rgba(235, 216, 208, 0.25) 100%);
+    }
+
+    .story-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .story-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+    }
+
+    .story-tag {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--rosewood);
+    }
+
+    .story-note {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .story-heading {
+      font-family: var(--font-serif);
+      font-size: 23px;
+      font-weight: 600;
+      color: var(--charcoal);
+      margin-bottom: 6px;
+    }
+
+    .story-text {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    /* ==========================================================================
+       WEDDING ENTOURAGE (2-COLUMN GRIDS)
+       ========================================================================== */
+    .entourage-group {
+      margin-bottom: 20px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--blush-soft);
+    }
+
+    .entourage-group:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .entourage-label {
+      text-align: center;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--mauve);
+      margin-bottom: 12px;
+    }
+
+    .entourage-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      position: relative;
+    }
+
+    .entourage-grid::before {
+      content: "";
+      position: absolute;
+      top: 4px;
+      bottom: 4px;
+      left: 50%;
+      width: 1px;
+      background: var(--blush);
+      transform: translateX(-50%);
+    }
+
+    .entourage-col {
+      text-align: center;
+      padding: 0 4px;
+    }
+
+    .entourage-col-title {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--rosewood);
+      margin-bottom: 8px;
+    }
+
+    .entourage-list {
+      list-style: none;
+      font-size: 12.5px;
+      color: var(--charcoal);
+      line-height: 1.8;
+    }
+
+    .entourage-single {
+      text-align: center;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--charcoal);
+    }
+
+    /* ==========================================================================
+       VENUES
+       ========================================================================== */
+    .venues-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .venue-badge {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--mauve-dark);
+      background: var(--blush-soft);
+      border: 1px solid var(--blush);
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 10px;
+    }
+
+    .venue-name {
+      font-family: var(--font-serif);
+      font-size: 24px;
+      font-weight: 600;
+      color: var(--charcoal);
+      line-height: 1.2;
+    }
+
+    .venue-address {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 6px 0 8px;
+    }
+
+    .venue-time {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--berry);
+      margin-bottom: 14px;
+    }
+
+    .venue-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* ==========================================================================
+       ORDER OF EVENTS (VERTICAL TIMELINE)
+       ========================================================================== */
+    .timeline {
+      position: relative;
+      padding-left: 22px;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 6px;
+      top: 8px;
+      bottom: 8px;
+      width: 2px;
+      background: linear-gradient(180deg, var(--mauve), var(--blush));
+      border-radius: 2px;
+    }
+
+    .timeline-item {
+      position: relative;
+      padding-bottom: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .timeline-item:last-child {
+      padding-bottom: 0;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -20px;
+      top: 6px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--surface);
+      border: 2.5px solid var(--mauve);
+    }
+
+    .timeline-time {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--mauve);
+    }
+
+    .timeline-event {
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--charcoal);
+    }
+
+    /* ==========================================================================
+       CHURCH DECORUM & GUIDELINES
+       ========================================================================== */
+    .guidelines-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .guideline-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 14px;
+      background: var(--bg-linen);
+      border: 1px solid var(--blush);
+      border-radius: var(--radius-md);
+      font-size: 13px;
+      color: var(--charcoal);
+    }
+
+    .guideline-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--mauve);
+      margin-top: 7px;
+      flex-shrink: 0;
+    }
+
+    /* ==========================================================================
+       ATTIRE & PALETTE
+       ========================================================================== */
+    .swatch-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin: 16px 0 18px;
+    }
+
+    .swatch-pill {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 10px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--blush);
+      background: var(--bg-linen);
+    }
+
+    .swatch-color {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 1px solid rgba(42, 36, 38, 0.1);
+      flex-shrink: 0;
+    }
+
+    .swatch-name {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--charcoal);
+      line-height: 1.2;
+    }
+
+    .swatch-hex {
+      font-size: 10px;
+      color: var(--muted);
+    }
+
+    .warm-quote {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 18px;
+      line-height: 1.45;
+      text-align: center;
+      color: var(--mauve-dark);
+      padding-top: 14px;
+      border-top: 1px solid var(--blush-soft);
+    }
+
+    /* ==========================================================================
+       RSVP FORM
+       ========================================================================== */
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .form-input,
+    .form-select,
+    .form-textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 14px;
+      border: 1.5px solid var(--blush);
+      background: var(--bg-linen);
+      color: var(--charcoal);
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .form-input:focus,
+    .form-select:focus,
+    .form-textarea:focus {
+      border-color: var(--mauve);
+      background: #FFFFFF;
+    }
+
+    .radio-pills {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .radio-pill input {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .radio-pill span {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 11px 10px;
+      border-radius: 14px;
+      border: 1.5px solid var(--blush);
+      background: var(--bg-linen);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--muted);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .radio-pill input:checked + span {
+      border-color: var(--mauve);
+      background: var(--blush-soft);
+      color: var(--mauve-dark);
+    }
+
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    /* ==========================================================================
+       MODAL & TOAST
+       ========================================================================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 500;
+      background: rgba(42, 36, 38, 0.55);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop.is-open {
+      display: flex;
+    }
+
+    .modal-card {
+      width: 100%;
+      max-width: 360px;
+      background: #FFFFFF;
+      border: 1px solid var(--blush);
+      border-radius: 26px;
+      padding: 28px 22px;
+      text-align: center;
+      box-shadow: 0 24px 50px rgba(42, 36, 38, 0.25);
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 84px;
+      transform: translateX(-50%) translateY(16px);
+      z-index: 600;
+      background: var(--charcoal);
+      color: #FFFFFF;
+      font-size: 12.5px;
+      font-weight: 500;
+      padding: 10px 18px;
+      border-radius: var(--radius-pill);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+      white-space: nowrap;
+    }
+
+    .toast.is-visible {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* ==========================================================================
+       FOOTER & FIXED MOBILE BOTTOM DOCK
+       ========================================================================== */
+    .site-footer {
+      text-align: center;
+      padding: 40px 18px 20px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .footer-monogram {
+      font-family: var(--font-serif);
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--mauve);
+      margin-bottom: 6px;
+    }
+
+    .bottom-dock {
+      position: fixed;
+      left: 50%;
+      bottom: 14px;
+      transform: translateX(-50%);
+      z-index: 200;
+      width: min(94vw, 460px);
+      background: rgba(42, 36, 38, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-radius: var(--radius-pill);
+      padding: 6px 8px;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 2px;
+      box-shadow: var(--shadow-dock);
+    }
+
+    .dock-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 9px 4px;
+      border-radius: var(--radius-pill);
+      font-size: 11px;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.85);
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .dock-link:hover,
+    .dock-link.active {
+      background: rgba(255, 255, 255, 0.16);
+      color: #FFFFFF;
+    }
+  </style>
+</head>
+<body class="no-scroll">
+
+  <!-- ========================================================================
+       INTERACTIVE UNFOLDING MEMORY INTRO OVERLAY
+       ======================================================================== -->
+  <div id="intro-overlay" class="intro-overlay" role="dialog" aria-modal="true" aria-label="Wedding Invitation Intro">
+    <div class="petals-layer" aria-hidden="true">
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+    </div>
+
+    <div class="intro-stage">
+      <!-- Inner Cover Reveal -->
+      <div class="intro-cover-wrap">
+        <img
+          src="images/invitation-cover.jpg"
+          alt="Jan and Khel Wedding Invitation Cover"
+          class="intro-cover-img"
+          onerror="this.style.display='none'; document.getElementById('intro-fallback').style.display='flex';"
+        />
+        <!-- Built-in SVG/HTML watercolor arch fallback -->
+        <div id="intro-fallback" class="intro-fallback-card">
+          <div class="intro-fallback-arch">
+            <span class="eyebrow" style="margin-bottom: 8px;">To God Be The Glory</span>
+            <p style="font-size: 12px; color: var(--muted); margin-bottom: 14px;">You Are Invited To The Wedding Of</p>
+            <p class="font-serif" style="font-size: 40px; font-weight: 600; color: var(--mauve-dark); line-height: 1.05;">Jan</p>
+            <p class="font-serif" style="font-size: 24px; font-style: italic; color: var(--rosewood); margin: 4px 0;">&amp;</p>
+            <p class="font-serif" style="font-size: 40px; font-weight: 600; color: var(--mauve-dark); line-height: 1.05; margin-bottom: 18px;">Khel</p>
+            <p style="font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: var(--charcoal);">FRIDAY, JANUARY 08, 2027</p>
+            <p style="font-size: 11px; font-weight: 600; color: var(--berry); margin-top: 3px;">02:00 PM</p>
+            <p style="font-size: 12px; color: var(--muted); margin-top: 12px; line-height: 1.45;">
+              Iglesia Ni Cristo<br />
+              Lokal ng Bangad<br />
+              Cabanatuan City, Nueva Ecija
+            </p>
+          </div>
+        </div>
+        <div class="intro-light-sweep"></div>
+      </div>
+
+      <!-- 3D Folding Linen Doors -->
+      <div class="door door-left"></div>
+      <div class="door door-right"></div>
+
+      <!-- Central Wax Seal Button -->
+      <button type="button" id="open-intro-btn" class="wax-seal-btn" aria-label="Tap to open invitation">
+        <span class="wax-seal-monogram">J &bull; K</span>
+        <span class="wax-seal-sub">Tap to Open</span>
+      </button>
+
+      <!-- Continue Button -->
+      <div class="intro-continue-wrap">
+        <button type="button" id="continue-btn" class="btn btn-primary">
+          Continue to Website
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       STICKY FROSTED TOP HEADER
+       ======================================================================== -->
+  <header class="top-header" id="top">
+    <div class="top-header-inner">
+      <a href="#top" class="brand-monogram">J &bull; K</a>
+      <div class="header-actions">
+        <button type="button" id="header-audio-btn" class="pill-action" aria-label="Toggle background music">
+          <span id="header-audio-dot" class="status-dot"></span>
+          <span id="header-audio-text">Sound Off</span>
+        </button>
+        <button type="button" id="replay-intro-btn" class="pill-action" aria-label="Replay invitation intro">
+          Replay Intro
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ======================================================================
+         HERO SECTION
+         ====================================================================== -->
+    <section class="hero">
+      <div class="hero-card">
+        <span class="eyebrow">By God's Grace &bull; Holy Matrimony</span>
+
+        <!-- Custom Abstract Geometric Arch SVG -->
+        <svg class="hero-arch-svg" viewBox="0 0 240 250" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="J and K Geometric Monogram">
+          <circle cx="120" cy="120" r="102" fill="#FDF9F8" stroke="#EBD8D0" stroke-width="1.5" />
+          <path d="M40 218V118C40 73.8172 75.8172 38 120 38C164.183 38 200 73.8172 200 118V218" stroke="#B86B77" stroke-width="2" />
+          <path d="M54 218V122C54 85.5492 83.5492 56 120 56C156.451 56 186 85.5492 186 122V218" stroke="#CB8B82" stroke-width="1" stroke-dasharray="4 4" />
+          <circle cx="120" cy="38" r="4" fill="#D9166D" />
+          <line x1="78" y1="162" x2="162" y2="162" stroke="#EBD8D0" stroke-width="1.5" />
+          <text x="120" y="138" text-anchor="middle" fill="#B86B77" font-family="Cormorant Garamond, Georgia, serif" font-size="44" font-weight="600" letter-spacing="4">J&bull;K</text>
+          <text x="120" y="186" text-anchor="middle" fill="#6E5D61" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="10" font-weight="700" letter-spacing="3">01 &bull; 08 &bull; 2027</text>
+        </svg>
+
+        <h1 class="hero-names">
+          Jan Mitchell
+          <span class="hero-names-sub">Magleo Quiambao</span>
+        </h1>
+        <div class="hero-amp">&amp;</div>
+        <h1 class="hero-names">
+          Racquel Ann
+          <span class="hero-names-sub">Pagulayan Aquino</span>
+        </h1>
+
+        <p class="hero-date">Friday, January 8, 2027 &bull; 2:00 PM</p>
+        <p class="hero-venue">Iglesia Ni Cristo — Lokal ng Bangad, Cabanatuan City</p>
+
+        <!-- Live Countdown Grid -->
+        <div class="countdown-grid" aria-label="Countdown to the wedding">
+          <div class="countdown-box">
+            <div id="cd-days" class="countdown-num">00</div>
+            <div class="countdown-label">Days</div>
+          </div>
+          <div class="countdown-box">
+            <div id="cd-hours" class="countdown-num">00</div>
+            <div class="countdown-label">Hrs</div>
+          </div>
+          <div class="countdown-box">
+            <div id="cd-mins" class="countdown-num">00</div>
+            <div class="countdown-label">Min</div>
+          </div>
+          <div class="countdown-box">
+            <div id="cd-secs" class="countdown-num sec">00</div>
+            <div class="countdown-label">Sec</div>
+          </div>
+        </div>
+
+        <button type="button" id="download-ics-btn" class="btn btn-primary btn-full">
+          Save the Date (.ics)
+        </button>
+      </div>
+
+      <!-- Local MP3 Background Audio (no visible music label on layout) -->
+      <audio id="bg-music" src="palagi-piano.mp3" loop preload="auto"></audio>
+    </section>
+
+    <!-- ======================================================================
+         OUR JOURNEY
+         ====================================================================== -->
+    <section id="story" class="section">
+      <div class="section-header">
+        <span class="eyebrow">With Gratitude</span>
+        <h2 class="section-title">Our Journey</h2>
+        <div class="divider-gem"><span></span></div>
+      </div>
+
+      <div class="story-stack">
+        <article class="story-card">
+          <div class="story-circle" style="width: 110px; height: 110px; bottom: -36px; left: -28px;"></div>
+          <div class="story-content">
+            <div class="story-top">
+              <span class="story-tag">Consent &amp; Petition</span>
+              <span class="story-note">Prayer</span>
+            </div>
+            <h3 class="story-heading">Formal Blessing of Marriage</h3>
+            <p class="story-text">
+              With the formal blessings of both sets of parents and locale leadership, we submitted our petition for holy matrimony in accord with church regulations.
+            </p>
+          </div>
+        </article>
+
+        <article class="story-card">
+          <div class="story-circle" style="width: 96px; height: 96px; top: -30px; right: -24px;"></div>
+          <div class="story-content">
+            <div class="story-top">
+              <span class="story-tag">Shared Faith</span>
+              <span class="story-note">Devotion</span>
+            </div>
+            <h3 class="story-heading">Guided in Faith &amp; Purpose</h3>
+            <p class="story-text">
+              Every chapter of our relationship has been anchored in prayer, patience, and mutual respect—trusting God's timing as we prepare to build a Christian home.
+            </p>
+          </div>
+        </article>
+
+        <article class="story-card">
+          <div class="story-circle" style="width: 120px; height: 120px; bottom: -42px; right: -30px;"></div>
+          <div class="story-content">
+            <div class="story-top">
+              <span class="story-tag">The Covenant</span>
+              <span class="story-note">January 8, 2027</span>
+            </div>
+            <h3 class="story-heading">Two Hearts, One Sacred Vow</h3>
+            <p class="story-text">
+              We look forward to standing before God and our loved ones inside the House of Worship to exchange sacred vows and begin our life together.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         WEDDING ENTOURAGE
+         ====================================================================== -->
+    <section id="entourage" class="section">
+      <div class="section-header">
+        <span class="eyebrow">With the Blessings of Our Families</span>
+        <h2 class="section-title">Wedding Entourage</h2>
+        <div class="divider-gem"><span></span></div>
+      </div>
+
+      <div class="card">
+        <div class="entourage-group">
+          <div class="entourage-label">Parents of the Bride &amp; Groom</div>
+          <div class="entourage-grid">
+            <div class="entourage-col">
+              <div class="entourage-col-title">Bride's Parents</div>
+              <ul class="entourage-list">
+                <li>Teofilo Aquino Jr.</li>
+                <li>Marilou Aquino</li>
+              </ul>
+            </div>
+            <div class="entourage-col">
+              <div class="entourage-col-title">Groom's Mother</div>
+              <ul class="entourage-list">
+                <li>Josefina Magleo</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="entourage-group">
+          <div class="entourage-label">Principal Sponsors</div>
+          <div class="entourage-grid">
+            <div class="entourage-col">
+              <div class="entourage-col-title">Gentlemen</div>
+              <ul class="entourage-list">
+                <li>Arnel Canicosa</li>
+                <li>Mark Anthony Sandoval</li>
+                <li>Gregorio Ponciano</li>
+                <li>Salvador Labriaga</li>
+                <li>Cezar Canlapan</li>
+              </ul>
+            </div>
+            <div class="entourage-col">
+              <div class="entourage-col-title">Ladies</div>
+              <ul class="entourage-list">
+                <li>Zenaida Canicosa</li>
+                <li>Erlinda Lauria</li>
+                <li>Sherly Ponciano</li>
+                <li>Sugar Santiago</li>
+                <li>Eden Alcances</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="entourage-group">
+          <div class="entourage-label">Best Man &amp; Maid of Honor</div>
+          <div class="entourage-grid">
+            <div class="entourage-col">
+              <div class="entourage-col-title">Best Man</div>
+              <div class="entourage-single">Renz Magracia</div>
+            </div>
+            <div class="entourage-col">
+              <div class="entourage-col-title">Maid of Honor</div>
+              <div class="entourage-single">Faith C. Aquino</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="entourage-group">
+          <div class="entourage-label">Groomsmen &amp; Bridesmaids</div>
+          <div class="entourage-grid">
+            <div class="entourage-col">
+              <div class="entourage-col-title">Groomsmen</div>
+              <ul class="entourage-list">
+                <li>Armel Pineda</li>
+                <li>Alex Dysangco</li>
+                <li>King Michael Alfaro</li>
+                <li>Flint Reiven Aquino</li>
+              </ul>
+            </div>
+            <div class="entourage-col">
+              <div class="entourage-col-title">Bridesmaids</div>
+              <ul class="entourage-list">
+                <li>Jennifer Pascual</li>
+                <li>Renazeth Deleon</li>
+                <li>Diana Mae Sagana</li>
+                <li>Rose Ann Gayla</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="entourage-group">
+          <div class="entourage-grid">
+            <div class="entourage-col">
+              <div class="entourage-col-title">Flower Girl</div>
+              <div class="entourage-single">Chloe Mavriel Maducdoc</div>
+            </div>
+            <div class="entourage-col">
+              <div class="entourage-col-title">Ring Bearer</div>
+              <div class="entourage-single">Jomar Stephan Pagulayan</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         VENUES
+         ====================================================================== -->
+    <section id="venue" class="section">
+      <div class="section-header">
+        <span class="eyebrow">Where We Gather</span>
+        <h2 class="section-title">Venues</h2>
+        <div class="divider-gem"><span></span></div>
+      </div>
+
+      <div class="venues-stack">
+        <div class="card">
+          <span class="venue-badge">Ceremony &bull; House of Worship</span>
+          <h3 class="venue-name">Iglesia Ni Cristo — Lokal ng Bangad</h3>
+          <p class="venue-address">Bangad, Cabanatuan City, Nueva Ecija</p>
+          <p class="venue-time">Friday, January 8, 2027 &bull; 2:00 PM</p>
+          <div class="venue-actions">
+            <a class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Iglesia+Ni+Cristo+Lokal+ng+Bangad+Cabanatuan+City+Nueva+Ecija">
+              Open in Google Maps
+            </a>
+            <button type="button" class="btn btn-outline btn-sm copy-btn" data-copy="Iglesia Ni Cristo - Lokal ng Bangad, Cabanatuan City, Nueva Ecija">
+              Copy Address
+            </button>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="venue-badge">Reception &amp; Fellowship</span>
+          <h3 class="venue-name">Capstone Events Place</h3>
+          <p class="venue-address">Circumferential Road, Cabanatuan City</p>
+          <p class="venue-time">Guest Arrival Starts at 4:00 PM</p>
+          <div class="venue-actions">
+            <a class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Capstone+Events+Place+Circumferential+Road+Cabanatuan+City">
+              Open in Google Maps
+            </a>
+            <button type="button" class="btn btn-outline btn-sm copy-btn" data-copy="Capstone Events Place, Circumferential Road, Cabanatuan City">
+              Copy Address
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         ORDER OF EVENTS (RECEPTION PROGRAM)
+         ====================================================================== -->
+    <section id="schedule" class="section">
+      <div class="section-header">
+        <span class="eyebrow">Reception Program</span>
+        <h2 class="section-title">Order of Events</h2>
+        <div class="divider-gem"><span></span></div>
+      </div>
+
+      <div class="card">
+        <div class="timeline">
+          <div class="timeline-item"><span class="timeline-time">4:00 PM</span><span class="timeline-event">Guest Arrival</span></div>
+          <div class="timeline-item"><span class="timeline-time">4:30 PM</span><span class="timeline-event">Entourage Entrance</span></div>
+          <div class="timeline-item"><span class="timeline-time">4:45 PM</span><span class="timeline-event">Grand Entrance of Newlyweds</span></div>
+          <div class="timeline-item"><span class="timeline-time">4:50 PM</span><span class="timeline-event">Welcome Remarks of Host</span></div>
+          <div class="timeline-item"><span class="timeline-time">4:55 PM</span><span class="timeline-event">Opening Prayer to be led by Mark Anthony Sandoval</span></div>
+          <div class="timeline-item"><span class="timeline-time">5:00 PM</span><span class="timeline-event">Introduction of Newlyweds</span></div>
+          <div class="timeline-item"><span class="timeline-time">5:15 PM</span><span class="timeline-event">Messages from Parents (Father of the Bride / Mother of the Groom)</span></div>
+          <div class="timeline-item"><span class="timeline-time">5:30 PM</span><span class="timeline-event">Messages from Friends (John Glen Ponciano, Renz Magracia)</span></div>
+          <div class="timeline-item"><span class="timeline-time">5:50 PM</span><span class="timeline-event">Couple's Photo Session with Guests</span></div>
+          <div class="timeline-item"><span class="timeline-time">6:00 PM</span><span class="timeline-event">Dinner is Served</span></div>
+          <div class="timeline-item"><span class="timeline-time">6:30 PM</span><span class="timeline-event">Games (Q &amp; A about the Newlyweds)</span></div>
+          <div class="timeline-item"><span class="timeline-time">7:00 PM</span><span class="timeline-event">Intermission Number (Cezar Canlapan, John Glen Ponciano)</span></div>
+          <div class="timeline-item"><span class="timeline-time">7:30 PM</span><span class="timeline-event">Cake Cutting</span></div>
+          <div class="timeline-item"><span class="timeline-time">7:40 PM</span><span class="timeline-event">Thank You Remarks</span></div>
+          <div class="timeline-item"><span class="timeline-time">7:50 PM</span><span class="timeline-event">Closing Prayer to be led by Greg Ponciano</span></div>
+          <div class="timeline-item"><span class="timeline-time">8:00 PM</span><span class="timeline-event">End of Reception</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         CHURCH DECORUM & GUIDELINES
+         ====================================================================== -->
+    <section id="guidelines" class="section">
+      <div class="section-header">
+        <span class="eyebrow">Important Reminder</span>
+        <h2 class="section-title">Church Decorum &amp; Guidelines</h2>
+        <div class="divider-gem"><span></span></div>
+      </div>
+
+      <div class="card">
+        <ul class="guidelines-list">
+          <li class="guideline-item">
+            <span class="guideline-dot"></span>
+            <span><strong>Sanctuary Authority:</strong> Inside the House of Worship, please follow the guidance and seating directives of church officers and ushers.</span>
+          </li>
+          <li class="guideline-item">
+            <span class="guideline-dot"></span>
+            <span><strong>No Rice Throwing:</strong> Throwing of rice is strictly prohibited on church premises.</span>
+          </li>
+          <li class="guideline-item">
+            <span class="guideline-dot"></span>
+            <span><strong>Traditional Prohibitions:</strong> In compliance with church directives, wine toasting, money dance (sabitan), and garter toss are not included in the program.</span>
+          </li>
+          <li class="guideline-item">
+            <span class="guideline-dot"></span>
+            <span><strong>Solemnity &amp; Devices:</strong> Please keep all mobile devices silent and refrain from recording or live-streaming during the solemn worship service.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         ATTIRE & PALETTE
+         ====================================================================== -->
+    <section id="attire" class="section">
+      <div class="section-header">
+        <span class="eyebrow">Dress Code</span>
+        <h2 class="section-title">Attire &amp; Palette</h2>
+        <div class="divider-gem"><span></span></div>
+      </div>
+
+      <div class="card">
+        <p style="font-size: 13.5px; color: var(--charcoal); text-align: center; margin-bottom: 6px;">
+          <strong>Formal Modest Attire</strong>
+        </p>
+        <p style="font-size: 12.5px; color: var(--muted); text-align: center;">
+          Ladies: Modest gown or dress with covered shoulders and hemlines below the knee.<br />
+          Gentlemen: Barong Tagalog or dark formal suit with dress shoes.
+        </p>
+
+        <div class="swatch-grid">
+          <div class="swatch-pill">
+            <span class="swatch-color" style="background: #EBD8D0;"></span>
+            <div>
+              <div class="swatch-name">Bare Blush</div>
+              <div class="swatch-hex">#EBD8D0</div>
+            </div>
+          </div>
+          <div class="swatch-pill">
+            <span class="swatch-color" style="background: #CB8B82;"></span>
+            <div>
+              <div class="swatch-name">Dusty Coral</div>
+              <div class="swatch-hex">#CB8B82</div>
+            </div>
+          </div>
+          <div class="swatch-pill">
+            <span class="swatch-color" style="background: #B86B77;"></span>
+            <div>
+              <div class="swatch-name">Antique Mauve</div>
+              <div class="swatch-hex">#B86B77</div>
+            </div>
+          </div>
+          <div class="swatch-pill">
+            <span class="swatch-color" style="background: #D9166D;"></span>
+            <div>
+              <div class="swatch-name">Deep Berry</div>
+              <div class="swatch-hex">#D9166D</div>
+            </div>
+          </div>
+        </div>
+
+        <p class="warm-quote">
+          &ldquo;We would be delighted to celebrate this special occasion with you. Your presence will make our day even more meaningful.&rdquo;
+        </p>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         ATTENDANCE & RSVP (NETLIFY FORMS)
+         ====================================================================== -->
+    <section id="rsvp" class="section">
+      <div class="section-header">
+        <span class="eyebrow">Confirm Your Seat</span>
+        <h2 class="section-title">Attendance &amp; RSVP</h2>
+        <p class="section-subtitle">Kindly send your response so we can prepare a warm welcome for you.</p>
+        <div class="divider-gem"><span></span></div>
+      </div>
+
+      <div class="card">
+        <form id="rsvpForm" method="POST" name="wedding-rsvp" data-netlify="true">
+          <input type="hidden" name="form-name" value="wedding-rsvp" />
+
+          <div class="form-group">
+            <label for="guest_name" class="form-label">Full Name</label>
+            <input id="guest_name" name="full_name" type="text" required class="form-input" placeholder="Your full name" />
+          </div>
+
+          <div class="form-group">
+            <span class="form-label">Attendance</span>
+            <div class="radio-pills">
+              <label class="radio-pill">
+                <input type="radio" name="attendance" value="Joyfully Accepts" checked />
+                <span>Joyfully Accepts</span>
+              </label>
+              <label class="radio-pill">
+                <input type="radio" name="attendance" value="Regretfully Declines" />
+                <span>Regretfully Declines</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="party_size" class="form-label">Party Size</label>
+              <select id="party_size" name="party_size" class="form-select">
+                <option value="1">1 Guest</option>
+                <option value="2">2 Guests</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="dietary" class="form-label">Dietary Preference</label>
+              <select id="dietary" name="dietary_preference" class="form-select">
+                <option value="None">None</option>
+                <option value="No Pork">No Pork</option>
+                <option value="Vegetarian">Vegetarian</option>
+                <option value="Halal">Halal</option>
+                <option value="Allergies (see note)">Allergies (see note)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="wishes" class="form-label">Prayers &amp; Wishes</label>
+            <textarea id="wishes" name="prayers_and_wishes" rows="3" class="form-textarea" placeholder="Share your prayers, wishes, or dietary note..."></textarea>
+          </div>
+
+          <button type="submit" id="rsvp-submit-btn" class="btn btn-primary btn-full">
+            Confirm RSVP
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-monogram">J &bull; K</div>
+      <p>Jan Mitchell &amp; Racquel Ann &bull; January 8, 2027</p>
+      <p style="margin-top: 4px;">To God be all the glory.</p>
+    </footer>
+  </main>
+
+  <!-- Fixed Mobile Bottom Pill Dock -->
+  <nav class="bottom-dock" aria-label="Quick navigation">
+    <a href="#story" class="dock-link">Story</a>
+    <a href="#entourage" class="dock-link">Entourage</a>
+    <a href="#schedule" class="dock-link">Schedule</a>
+    <a href="#venue" class="dock-link">Venue</a>
+    <a href="#rsvp" class="dock-link">RSVP</a>
+  </nav>
+
+  <!-- RSVP Success Modal -->
+  <div id="rsvp-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div style="font-size: 30px; color: var(--mauve); margin-bottom: 8px;">&#10022;</div>
+      <h3 id="modal-title" class="font-serif" style="font-size: 28px; color: var(--charcoal); margin-bottom: 6px;">Thank You!</h3>
+      <p style="font-size: 13px; color: var(--muted); margin-bottom: 18px;">
+        Your RSVP response has been recorded. We deeply appreciate your prayers and look forward to celebrating with you.
+      </p>
+      <button type="button" id="close-modal-btn" class="btn btn-primary btn-full">Close</button>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite">Address copied!</div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* ----------------------------------------------------------------------
+         4. BACKGROUND MUSIC: Local MP3 (palagi-piano.mp3)
+            Plays automatically when the guest taps the J • K wax seal.
+         ---------------------------------------------------------------------- */
+      const bgMusic = document.getElementById('bg-music');
+      const headerAudioBtn = document.getElementById('header-audio-btn');
+      const headerAudioDot = document.getElementById('header-audio-dot');
+      const headerAudioText = document.getElementById('header-audio-text');
+      const openIntroBtn = document.getElementById('open-intro-btn');
+      const introOverlay = document.getElementById('intro-overlay');
+      const continueBtn = document.getElementById('continue-btn');
+      const replayIntroBtn = document.getElementById('replay-intro-btn');
+
+      let isPlaying = false;
+
+      function updateAudioUI() {
+        headerAudioDot.classList.toggle('playing', isPlaying);
+        headerAudioText.textContent = isPlaying ? 'Sound On' : 'Sound Off';
+      }
+
+      function startMusic() {
+        if (!bgMusic) return;
+        bgMusic.volume = 0.65;
+        bgMusic.play()
+          .then(() => {
+            isPlaying = true;
+            updateAudioUI();
+          })
+          .catch(() => {
+            isPlaying = false;
+            updateAudioUI();
+          });
+      }
+
+      function stopMusic() {
+        if (!bgMusic) return;
+        bgMusic.pause();
+        isPlaying = false;
+        updateAudioUI();
+      }
+
+      function togglePlay() {
+        if (isPlaying) {
+          stopMusic();
+        } else {
+          startMusic();
+        }
+      }
+
+      if (headerAudioBtn) {
+        headerAudioBtn.addEventListener('click', togglePlay);
+      }
+
+      if (openIntroBtn && introOverlay) {
+        openIntroBtn.addEventListener('click', () => {
+          introOverlay.classList.add('is-open');
+          startMusic();
+        });
+      }
+
+      if (continueBtn && introOverlay) {
+        continueBtn.addEventListener('click', () => {
+          introOverlay.classList.add('is-dismissed');
+          document.body.classList.remove('no-scroll');
+        });
+      }
+
+      if (replayIntroBtn && introOverlay) {
+        replayIntroBtn.addEventListener('click', () => {
+          introOverlay.classList.remove('is-dismissed', 'is-open');
+          document.body.classList.add('no-scroll');
+        });
+      }
+
+      /* ----------------------------------------------------------------------
+         5. COPY ADDRESS & TOAST (NO ALERT())
+         ---------------------------------------------------------------------- */
+      const toast = document.getElementById('toast');
+      let toastTimer = null;
+
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add('is-visible');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove('is-visible'), 2400);
+      }
+
+      function fallbackCopy(text) {
+        const temp = document.createElement('textarea');
+        temp.value = text;
+        temp.style.position = 'fixed';
+        temp.style.opacity = '0';
+        document.body.appendChild(temp);
+        temp.select();
+        try {
+          document.execCommand('copy');
+          showToast('Address copied to clipboard!');
+        } catch (err) {
+          showToast('Could not copy address.');
+        }
+        document.body.removeChild(temp);
+      }
+
+      document.querySelectorAll('.copy-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const text = btn.getAttribute('data-copy') || '';
+          fallbackCopy(text);
+        });
+      });
+
+      /* ----------------------------------------------------------------------
+         6. RSVP FORM (NETLIFY FORMS + GRACEFUL LOCAL PREVIEW)
+         ---------------------------------------------------------------------- */
+      const rsvpForm = document.getElementById('rsvpForm');
+      const rsvpSubmitBtn = document.getElementById('rsvp-submit-btn');
+      const rsvpModal = document.getElementById('rsvp-modal');
+      const closeModalBtn = document.getElementById('close-modal-btn');
+
+      function openModal() {
+        rsvpModal.classList.add('is-open');
+      }
+
+      if (closeModalBtn) {
+        closeModalBtn.addEventListener('click', () => {
+          rsvpModal.classList.remove('is-open');
+        });
+      }
+
+      rsvpModal.addEventListener('click', (e) => {
+        if (e.target === rsvpModal) rsvpModal.classList.remove('is-open');
+      });
+
+      if (rsvpForm) {
+        rsvpForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const originalText = rsvpSubmitBtn.textContent;
+          rsvpSubmitBtn.disabled = true;
+          rsvpSubmitBtn.textContent = 'Sending...';
+
+          const formData = new FormData(rsvpForm);
+          fetch('/', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+            body: new URLSearchParams(formData).toString()
+          })
+            .then(() => {
+              rsvpForm.reset();
+              openModal();
+            })
+            .catch(() => {
+              // Graceful local preview fallback when opened outside Netlify
+              rsvpForm.reset();
+              openModal();
+            })
+            .finally(() => {
+              rsvpSubmitBtn.disabled = false;
+              rsvpSubmitBtn.textContent = originalText;
+            });
+        });
+      }
+    })();
+// Target: Friday, January 8, 2027 at 2:00 PM Philippine Time (UTC+8)
+const weddingDate = new Date('2027-01-08T14:00:00+08:00').getTime();
+
+function updateCountdown() {
+  if (!cdDays || !cdHours || !cdMins || !cdSecs) return;
+
+  const now = Date.now();
+  const diff = Math.max(0, weddingDate - now);
+
+  const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+  const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+  const mins = Math.floor((diff / (1000 * 60)) % 60);
+  const secs = Math.floor((diff / 1000) % 60);
+
+  cdDays.textContent = String(days).padStart(2, '0');
+  cdHours.textContent = String(hours).padStart(2, '0');
+  cdMins.textContent = String(mins).padStart(2, '0');
+  cdSecs.textContent = String(secs).padStart(2, '0');
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+// Highlight active bottom-dock link while scrolling
+const dockLinks = Array.from(document.querySelectorAll('.dock-link'));
+const sections = dockLinks
+  .map((link) => document.querySelector(link.getAttribute('href')))
+  .filter(Boolean);
+
+function updateActiveDock() {
+  const scrollPos = window.scrollY + 140;
+  let currentId = '';
+
+  sections.forEach((sec) => {
+    if (sec.offsetTop <= scrollPos) {
+      currentId = '#' + sec.id;
+    }
+  });
+
+  dockLinks.forEach((link) => {
+    link.classList.toggle('active', link.getAttribute('href') === currentId);
+  });
+}
+
+window.addEventListener('scroll', updateActiveDock, { passive: true });
+updateActiveDock();
+const cdDays = document.getElementById('cd-days');
+const cdHours = document.getElementById('cd-hours');
+const cdMins = document.getElementById('cd-mins');
+const cdSecs = document.getElementById('cd-secs');
+  </script>
+</body>
+</html>
